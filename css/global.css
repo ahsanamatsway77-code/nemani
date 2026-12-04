@@ -1,0 +1,132 @@
+/* Font lokal (tanpa Google Fonts): Poppins untuk teks, Montserrat untuk heading & tombol */
+@font-face {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url(../assets/fonts/poppins-400.woff) format("woff");
+}
+
+@font-face {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url(../assets/fonts/poppins-500.woff) format("woff");
+}
+
+@font-face {
+  font-family: "Poppins";
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+  src: url(../assets/fonts/poppins-700.woff) format("woff");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  src: url(../assets/fonts/montserrat-var.woff) format("woff");
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 8% 8%, rgba(221,254,255,.72), transparent 38%),
+    linear-gradient(145deg, #f7fcfc 0%, #fbfbfd 52%, #f2f8f6 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  font: 400 15px/1.5 var(--ff-body);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+img,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--lav);
+  outline-offset: 2px;
+}
+
+:root[data-contrast="high"] :focus-visible {
+  outline-color: #000;
+  outline-width: 4px;
+}
+
+.sr {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  background: var(--green);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  z-index: 99;
+}
+
+.skip:focus {
+  left: 8px;
+}
+
+.ico {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+

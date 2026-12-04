@@ -1,0 +1,40 @@
+import { register, start } from './router.js';
+import { applyContrast } from './components.js';
+import { store } from './utils/storage.js';
+import './utils/orders.js'; // mendaftarkan pemuatan pesanan saat login
+import { initAuth } from './services/firebase.js';
+import splash from './pages/splash.js';
+import login from './pages/login.js';
+import registerPage from './pages/register.js';
+import home from './pages/home.js';
+import explore from './pages/explore.js';
+import detail from './pages/destination-detail.js';
+import booking from './pages/booking.js';
+import guides from './pages/guides.js';
+import guideDetail from './pages/guide-detail.js';
+import checkout from './pages/checkout.js';
+import payment from './pages/payment.js';
+import activity from './pages/activity.js';
+import chat from './pages/chat.js';
+import profile from './pages/profile.js';
+import notFound from './pages/not-found.js';
+
+applyContrast(store.get('contrast', false));
+register('/splash', splash);
+register('/login', login);
+register('/register', registerPage);
+register('/home', home);
+register('/explore', explore);
+register('/destination/:id', detail);
+register('/booking/:id', booking);
+register('/guides', guides);
+register('/guide/:id', guideDetail);
+register('/checkout', checkout);
+register('/payment', payment);
+register('/activity', activity);
+register('/chat', chat);
+register('/chat/:code', chat);
+register('/account', profile);
+register('/404', notFound);
+
+initAuth().catch((e) => console.error('[auth]', e)).then(() => start());

@@ -1,0 +1,43 @@
+:root {
+  --green: #0b7d3e;
+  --green-dark: #08652f;
+  --slate: #3f6177;
+  --lav: #7b80b8;
+  --lav-soft: #aab0d4;
+  --mint: #ddfeff;
+  --brown: #a5705b;
+  --yellow: #ffd21f;
+  --red: #e02020;
+  --bg: #fafafa;
+  --text: #3f6177;
+  --muted: #6f8794;
+  --line: #a9c4bc;
+  --white: #fff;
+  --ff-body: "Poppins", system-ui, sans-serif;
+  --ff-head: "Montserrat", "Poppins", system-ui, sans-serif;
+  --r-input: 10px;
+  --r-card: 16px;
+  --r-pill: 999px;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --touch: 48px;
+  --shadow: 0 4px 14px rgba(63, 97, 119, 0.14);
+}
+
+:root[data-contrast="high"] {
+  --bg: #fff;
+  --text: #000;
+  --muted: #222;
+  --line: #000;
+  --slate: #000;
+  --green: #005a24;
+  --green-dark: #003d18;
+  --lav: #2b2f7a;
+  --mint: #fff;
+  --brown: #5a2e1e;
+  --lav-soft: #e3e5f5;
+}

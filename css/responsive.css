@@ -1,0 +1,70 @@
+/* Breakpoint kecil: jaga agar form dan navigasi tidak terjepit. */
+@media (max-width: 359px) {
+  .screen { padding-inline: var(--s3); }
+  .pagetitle { font-size: 19px; }
+  .pcols { grid-template-columns: 1fr; }
+  .tr1 { flex-wrap: wrap; }
+}
+
+/* Tablet: konten mulai memakai ruang horizontal dan kartu bertambah lebar. */
+@media (min-width: 768px) {
+  .screen { padding-inline: var(--s6); }
+  .logo-full { width: 210px; }
+  .screen.main, .screen.flow { max-width: 900px; padding-inline: var(--s5); }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .dbody, .gbody, .gdetail .cta--flow { padding-inline: var(--s5); }
+  .cta { padding-inline: var(--s5); }
+  .glist { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cp { font-size: 18px; }
+  .checkout .rows, .payment .pcols { font-size: 15px; }
+}
+
+/* Desktop: navigasi samping tetap, konten menjadi kanvas lebar dengan hierarki jelas. */
+@media (min-width: 1024px) {
+  .auth-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(440px, 560px); }
+  .auth-art { display: block; position: sticky; top: 0; height: 100dvh; overflow: hidden; }
+  .auth-art img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+  .auth-wrap .screen { max-width: none; justify-content: center; padding-inline: clamp(32px, 5vw, 72px); }
+  .auth-wrap .register.screen { justify-content: flex-start; }
+  .auth-wrap .screen > * { width: 100%; max-width: 460px; margin-inline: auto; }
+
+  .shell { padding-left: 248px; }
+  .screen.main { width: 100%; max-width: 1480px; min-height: 100svh; padding: 36px clamp(32px, 4vw, 64px) 56px; margin-inline: auto; }
+  .screen.flow { max-width: 980px; }
+  .screen.detail { padding: 0 0 56px; }
+  .bnav { left: 0; top: 0; bottom: 0; transform: none; width: 248px; flex-direction: column; justify-content: flex-start; align-items: stretch; gap: 8px; border-radius: 0 24px 24px 0; padding: 32px 16px; box-shadow: 4px 0 24px rgba(34, 61, 78, .08); }
+  .bnav::before { content: "NEMANI"; display: block; padding: 0 16px 28px; color: var(--green); font: 800 22px var(--ff-head); letter-spacing: .08em; }
+  .bnav a { flex: none; width: 100%; max-width: none; min-height: 54px; flex-direction: row; justify-content: flex-start; gap: 14px; padding: 0 16px; font-size: 14px; border-radius: 14px; }
+  .bnav a .ico { width: 22px; height: 22px; }
+
+  .homehead { min-height: 72px; margin-bottom: 16px; }
+  .logo-h { width: 190px; }
+  .slide a { aspect-ratio: 3.6 / 1; }
+  .stext h2 { font-size: clamp(28px, 2.2vw, 36px); }
+  .cats { grid-template-columns: repeat(6, minmax(0, 1fr)); max-width: 980px; padding: 0; gap: 16px; }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+  .card { border-radius: 20px; }
+  .cphoto { aspect-ratio: 1.65 / 1; }
+  .hero { max-height: 520px; aspect-ratio: 2.5 / 1; margin-bottom: 28px; }
+  .dbody { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr); gap: clamp(32px, 4vw, 64px); padding-inline: clamp(32px, 5vw, 72px); align-items: start; }
+  .dmain, .dside { min-width: 0; }
+  .dside { position: sticky; top: 28px; }
+  .cta { position: static; max-width: 560px; padding: 18px clamp(32px, 5vw, 72px); background: none; }
+  .map { aspect-ratio: 2.2 / 1; }
+  .glist { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ghero { border-radius: 0 0 24px 24px; }
+  .booking .dcard { max-width: 680px; }
+  .screen.chat { height: min(100dvh, 1100px); min-height: 760px; max-width: 1040px; }
+  .screen.activity, .screen.account { max-width: 1040px; }
+  .alist2 { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .alist2 .acard:has(.live) { grid-column: 1 / -1; }
+  .lmap { aspect-ratio: 3 / 1; max-height: 320px; }
+  .screen.flow.booking, .screen.flow.checkout, .screen.flow.payment { max-width: 780px; }
+  .cta.cta--flow { position: static; max-width: 600px; padding-inline: 0; }
+  .gdetail .cta.cta--flow { padding-inline: 40px; }
+}
+
+@media (min-width: 1440px) {
+  .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .screen.main { padding-inline: 64px; }
+}
